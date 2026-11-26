@@ -1,3 +1,49 @@
-<p>this is a 
-    demo for shoaib 
-</p>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Test Your Knowledge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>QuizMaster</h1>
+            <p>Challenge Your Knowledge</p>
+        </header>
+
+        <main id="quiz-screen">
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 10</span>
+                <span id="timer">Time: 15s</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options" class="options"></div>
+
+            <button id="next-btn" disabled>Next Question</button>
+        </main>
+
+        <section id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your Score</p>
+            <h1 id="final-score">0 / 10</h1>
+            <p id="result-message"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
